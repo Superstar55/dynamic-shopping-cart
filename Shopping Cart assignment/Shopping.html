@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Dynamic Shopping Cart</h1>
+
+<div class="container">
+
+    <div class="products">
+        <h2>Products</h2>
+
+        <div class="product">
+            <h3>Television</h3>
+            <p>Price: $800</p>
+            <button class="add-btn"
+            onclick="addToCart('Television',800)">
+            Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <h3>Smartphone</h3>
+            <p>Price: $500</p>
+            <button class="add-btn"
+            onclick="addToCart('Smartphone',500)">
+            Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <h3>Speaker</h3>
+            <p>Price: $120</p>
+            <button class="add-btn"
+            onclick="addToCart('Speaker',120)">
+            Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <h3>Printer</h3>
+            <p>Price: $60</p>
+            <button class="add-btn"
+            onclick="addToCart('Printer',60)">
+            Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <h3>Camera</h3>
+            <p>Price: $40</p>
+            <button class="add-btn"
+            onclick="addToCart('Camera',40)">
+            Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+    <div class="cart">
+        <h2>Shopping Cart</h2>
+
+        <div id="cartItems"></div>
+
+        <div id="total">
+            Total: $0
+        </div>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
